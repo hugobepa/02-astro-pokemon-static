@@ -1,10 +1,23 @@
 ---
-import Mainlayout from '../layout/Mainlayout.astro'
+import type { PokemonListResponse } from '../interfaces/pokemon-list.response';
+import Mainlayout from '../layout/MainLayout.astro'
+
+const resp= await fetch('https://pokeapi.co/api/v2/pokemon');
+const data = await resp.json() as PokemonListResponse;
+
+
+
 const title = 'Pokemon static | Home';
 ---
 
 <Mainlayout title={title}>
-	<h1 class="text-3xl font-bold text-red-600 underline">Astro</h1>
+	<h1 class="text-3xl">listado de pokemons</h1>
+	<hr />
+	<ul>
+		{data.results.map((pokemon) => (
+			<li>{pokemon.name}</li>
+		))}
+	</ul>
 </Mainlayout>
 		
 

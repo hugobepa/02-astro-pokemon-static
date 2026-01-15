@@ -1,4 +1,4 @@
-# ESTILOS
+# ESTILOS CSS
 
 (estilos)[https://docs.astro.build/es/guides/styling/]
 (ejemploEstilos)[https://gist.github.com/Klerith/6659142852f95466340f79f6d226870b]
