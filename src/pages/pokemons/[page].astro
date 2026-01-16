@@ -18,19 +18,18 @@ const{page}	= Astro.props;
 const title = 'Pokemon static | Home';
 ---
 
-
 <MainLayout title={title}>
-	<h1 class="text-3xl">listado de pokemons</h1>
-	<hr />
-	<section
-	aria-label="Pokémon List"
-	class="grid grid-cols-1 sm:grid-cols-4 lg:grid-cols-5 gap-4 mt-5"
-	>
-	{page.data.map(({ name, url }) => <PokemonCard name={name} url={url} />)}
+  <h1 class="text-3xl">Listado de Pokémons</h1>
+  <hr />
 
-	</section>
-	
-	<section class="flex mt-10 gap-2 items-center">
+  <section
+    aria-label="Listado de Pokémons"
+    class="grid grid-cols-1 sm:grid-cols-4 md:grid-cols-5 gap-4 mt-5"
+  >
+    {page.data.map(({ name, url }) => <PokemonCard name={name} url={url} />)}
+  </section>
+
+  <section class="flex mt-10 gap-2 items-center">
     <!-- {
       page.url.prev && (
         <a class="btn" href={page.url.prev}>
@@ -67,14 +66,11 @@ const title = 'Pokemon static | Home';
 </MainLayout>
 
 <style>
-	  @reference '../../styles/global.css';
-	  .btn {
-	@apply bg-blue-500 hover:bg-blue-700 px-2 py-1 text-white font-bold rounded-md cursor-pointer;
-	  }
-	  .disabled {
-		@apply bg-gray-600 text-gray-400  px-2 py-1 font-bold rounded-md cursor-not-allowed;
-	  }
-</style>	
-		
-
-	
+    @reference '../../styles/global.css';
+    .btn {
+  @apply bg-blue-500 hover:bg-blue-700 px-2 py-1 text-white font-bold rounded-md cursor-pointer;
+    }
+    .disabled {
+    @apply bg-gray-600 text-gray-400  px-2 py-1 font-bold rounded-md cursor-not-allowed;
+    }
+</style>  
