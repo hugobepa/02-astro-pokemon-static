@@ -9,6 +9,11 @@
 (estilos)[https://docs.astro.build/es/guides/styling/]
 (view-transitions)[https://docs.astro.build/es/guides/view-transitions/]
 
+### rutas dinamicas
+
+(paginaDinamicas)[https://docs.astro.build/en/reference/errors/get-static-paths-required/]
+(getStaticPaths())[https://docs.astro.build/en/reference/routing-reference/#getstaticpaths]
+
 ## externa
 
 (templates_404)[https://dev.to/stackfindover/35-html-404-page-templates-5bge]

@@ -1,0 +1,20 @@
+---
+import type { GetStaticPaths } from "astro";
+import MainLayout from "../../layout/MainLayout.astro"
+
+export const getStaticPaths = (() => {
+    
+    return [
+        { params: { name: 'bulbasaur' } },
+        { params: { name: 'charmander' } },
+        { params: { name: 'squirtle' } },
+    ];
+}) satisfies GetStaticPaths;
+
+const { name } = Astro.params;
+---
+
+<MainLayout title="algun pokemon">
+    <h1 class="text-3xl capitalize">{name}</h1>
+   
+</MainLayout>
