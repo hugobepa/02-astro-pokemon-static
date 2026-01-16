@@ -9,6 +9,7 @@
 (estilos)[https://docs.astro.build/es/guides/styling/]
 (view-transitions)[https://docs.astro.build/es/guides/view-transitions/]
 (paginas-estaticas)[https://docs.astro.build/en/reference/routing-reference/#paginate]
+(pathAlias)[https://docs.astro.build/en/guides/imports/#aliases]
 
 ### rutas dinamicas
 
@@ -34,5 +35,4 @@
 (colors)[https://delucis.github.io/expressive-code-color-chips/]
 (startlight)[https://delucis.github.io/starlight-theme-flexoki/]
 (starligh-markdown)[https://delucis.github.io/starlight-markdown-blocks/]
-
 (temas)[https://astro.build/themes/1/]
