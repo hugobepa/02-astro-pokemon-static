@@ -8,6 +8,7 @@
 (layouts)[https://docs.astro.build/es/basics/layouts/]
 (estilos)[https://docs.astro.build/es/guides/styling/]
 (view-transitions)[https://docs.astro.build/es/guides/view-transitions/]
+(paginas-estaticas)[https://docs.astro.build/en/reference/routing-reference/#paginate]
 
 ### rutas dinamicas
 
