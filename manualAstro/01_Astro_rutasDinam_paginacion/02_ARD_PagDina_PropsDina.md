@@ -76,7 +76,7 @@ const { name } = Astro.params;
     </audio>
 ```
 
-### props en MainLyaot:
+### props en MainLayot:
 
 - añadimos la etiqueta `id` y `name`: `` <MainLayout title={`Pokémon - #${id} ${name}`}>  ``
 
