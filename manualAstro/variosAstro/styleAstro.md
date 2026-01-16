@@ -1,0 +1,48 @@
+# USAR ESTILOS SCOPE TAILWIND
+
+- para poder trabajar estilos tailwind en scope necesitamos ` @reference` o `@import `
+
+```
+<style>
+    @reference '../../styles/global.css';
+    @import '../../styles/global.css';
+    a{
+        @apply hover:underline text-blue-500;
+    }
+
+</style>
+```
+
+# ESTILOS CONDICIONALES
+
+0. crear valor booleano controlar condicion `isBig` en component `src\components\pokemons\PokemondCard.astro`:
+
+- se pone opcional para solo perdirlo en true
+
+```
+interface Props{
+    isBig?: boolean
+}
+const {url, name, isBig = false} = Astro.props;
+```
+
+1. trabajamos con la condicion `isBig` en component `src\components\pokemons\PokemondCard.astro`:
+
+```
+opcion 1:
+
+   class={`rounded border flex flex-col justify-center items-center p-2 ${ !isBig && 'border' }`}>
+
+opcion 2:
+
+class:list={[
+`rounded flex flex-col justify-center items-center p-2 `,
+{
+    'w-26 h-26': isBig,
+    'w-16 h-16': !isBig,
+}
+]}
+
+```
+
+5. activamos el estilo opcional del component `isBig `: ` <PokemonCard name={name} url={url}  isBig/>`
