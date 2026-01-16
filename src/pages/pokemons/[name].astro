@@ -31,10 +31,13 @@ const { name } = Astro.params;
 const {  url } = Astro.props;
 const id = url.split('/').at(-2);
 const audioSrc = `https://raw.githubusercontent.com/PokeAPI/cries/main/cries/pokemon/latest/${id}.ogg`;
+const imageSrc = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`;
 ---
 
 <MainLayout
  title={`Pokémon - #${id} ${name}`}
+ description={`Detalle del pokémon #${id} ${name}`}
+ image={imageSrc}
 >
 
     <section class="mt-10 mx-10 flex flex-col justify-center items-center">
