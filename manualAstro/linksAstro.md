@@ -17,6 +17,7 @@
 ## externa
 
 (templates_404)[https://dev.to/stackfindover/35-html-404-page-templates-5bge]
+(apiPokemon)[https://pokeapi.co/]
 
 ### deploy
 
