@@ -74,3 +74,19 @@ import { ClientRouter,fade,slide } from 'astro:transitions';
 <body transition:animate="slide">
 <img transition:name={`${name}-image`}
 ```
+
+## Zero-JavaScript View Transitions
+
+```
+---
+ import { ViewTransitions } from "astro:transitions";
+---
+<head>
+  <ViewTransitions fallback="none" />
+  <style>
+    @view-transition {
+      navigation: auto;
+    }
+  <style>
+</head>
+```
