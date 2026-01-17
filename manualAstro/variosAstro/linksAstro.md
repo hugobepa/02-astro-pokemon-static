@@ -11,6 +11,9 @@
 (paginas-estaticas)[https://docs.astro.build/en/reference/routing-reference/#paginate]
 (pathAlias)[https://docs.astro.build/en/guides/imports/#aliases]
 (cicloTrabaosViewTransitionJS)[https://docs.astro.build/en/guides/view-transitions/#lifecycle-events]
+(islasFrameworksAdapter)[https://docs.astro.build/en/guides/integrations-guide/]
+(directivasTemplate)[https://docs.astro.build/en/reference/directives-reference/#client-directives]
+(#transitionpersist-props)[https://docs.astro.build/en/guides/view-transitions/#transitionpersist-props]
 
 ### rutas dinamicas
 
@@ -44,6 +47,10 @@
 
 (templates_404)[https://dev.to/stackfindover/35-html-404-page-templates-5bge]
 (navBar)[https://www.creative-tim.com/twcomponents/component/simple-navbar-3]
+
+### externos frameworks islas
+
+(solid)[https://www.solidjs.com/]
 
 ### externos apis
 

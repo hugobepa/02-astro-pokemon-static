@@ -24,7 +24,7 @@ npm run preview ( ver como quedaria en produccion (haber creado antes la `/dist`
 
 `<button onclick="history.back()" class="text-blue-500 hover:underline ml-4">regresar</button> `
 
-# EXPLICACION CCILOS DE CARGA
+# EXPLICACION CIcLOS DE CARGA
 
 (cicloTrabaosViewTransitionJS)[https://docs.astro.build/en/guides/view-transitions/#lifecycle-events]
 
@@ -40,6 +40,38 @@ npm run preview ( ver como quedaria en produccion (haber creado antes la `/dist`
     // despues de que la pagina se cargo
     document.addEventListener('astro:page-load',()=>{console.log('hola')})
 ```
+
+# tipos directrices components isla
+
+(directivasTemplate)[https://docs.astro.build/en/reference/directives-reference/#client-directives]
+
+(viewTransition)[https://docs.astro.build/en/guides/view-transitions/]
+
+0. directrices de props y valores:
+
+`<video controls="" autoplay="" transition:persist="playing-video">`
+
+`<Counter client:load transitionpersist-props transition:persist="counter"`:
+
+- comparten valor la misma compenentes en diferentes pagina:`transition:persist="counter"`
+- persiste el valor de la prop: `#transitionpersist-props`
+
+1. directrices de carga:
+
+## lado cliente
+
+`<ClientComponent client:xxxx>`
+
+- carga rapida y prioritaria: `client:load`
+- carga normal, se carga cuando la pagina esta cargada: `client:idle` o `client:idle={{timeout: 500}}`
+- solo se carga cuando se ve esa parte de la pagina: `client:visible`
+- con margen gracia para que entre en pantalla : `client:visible={{rootMargin: "200px"}}`
+- cargar segun el dispositivo: `client:media="(max-width: 50em)"`
+- como el load pero solo en el lado cliente -puro client- (especificar framework)(evitar error localstore): `client:only="react"`
+
+### añadir view-transition a un compement isla
+
+`` <img style={`view-transition-name: ${pokemon.name}-image`}``
 
 # PATH ALIAS
 
