@@ -2,6 +2,8 @@
 
 - para poder trabajar estilos tailwind en scope necesitamos ` @reference` o `@import `
 
+## estilo por etiquetas
+
 ```
 <style>
     @reference '../../styles/global.css';
@@ -12,6 +14,23 @@
 
 </style>
 ```
+
+## estilo por id
+
+- damos estilo al grupo de botones por `id`:
+
+  ```
+    <style>
+    @reference '../../styles/global.css';
+    @import '../../styles/global.css';
+    ...
+    #btn-favorite {
+        @apply hover:animate-pulse;
+    }
+    </style>
+  ```
+
+- usar estilo del botton: `<button id="btn-favorite" class="ml-4 mt-4">`
 
 # ESTILOS CONDICIONALES
 

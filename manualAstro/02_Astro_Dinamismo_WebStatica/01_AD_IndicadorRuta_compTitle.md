@@ -117,7 +117,7 @@ const currentPath = Astro.url.pathname
 
 ---
 
-<h1 class="text-5xl font-bold">
+<h1 class="text-5xl font-bold capitalize">
     <slot/>
 </h1>
 

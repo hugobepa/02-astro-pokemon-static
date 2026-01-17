@@ -13,8 +13,8 @@ npm run preview ( ver como quedaria en produccion (haber creado antes la `/dist`
 # ABREVIATURAS
 
 1. crear ScriptComponent dentro de "src\components\Navbar.astro": component + TAB
-
-2. github repositorio cambiar ` .com  x  .dev` abrir VS nube
+2. si ponemos en archivo ` .flex.flex-row` + tab . Se crea div con esas classes de tailwind
+3. github repositorio cambiar ` .com  x  .dev` abrir VS nube
 
 # VOLVER PAGINA ANTERIOR
 

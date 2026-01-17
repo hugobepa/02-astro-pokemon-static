@@ -16,12 +16,6 @@
 (paginaDinamicas)[https://docs.astro.build/en/reference/errors/get-static-paths-required/]
 (getStaticPaths())[https://docs.astro.build/en/reference/routing-reference/#getstaticpaths]
 
-## externa
-
-(templates_404)[https://dev.to/stackfindover/35-html-404-page-templates-5bge]
-(navBar)[https://www.creative-tim.com/twcomponents/component/simple-navbar-3]
-(apiPokemon)[https://pokeapi.co/]
-
 ### deploy
 
 (netfly)[https://www.netlify.com/]
@@ -37,3 +31,20 @@
 (startlight)[https://delucis.github.io/starlight-theme-flexoki/]
 (starligh-markdown)[https://delucis.github.io/starlight-markdown-blocks/]
 (temas)[https://astro.build/themes/1/]
+
+## externos
+
+### externos apis
+
+(apiSimpson)[https://thesimpsonsapi.com/]
+(apiPokemon)[https://pokeapi.co/]
+
+### externos iconos
+
+(astroIcon)[https://www.astroicon.dev/]
+(iconify)[https://icon-sets.iconify.design/]
+
+### externas recursos UI
+
+(templates_404)[https://dev.to/stackfindover/35-html-404-page-templates-5bge]
+(navBar)[https://www.creative-tim.com/twcomponents/component/simple-navbar-3]
