@@ -24,6 +24,23 @@ npm run preview ( ver como quedaria en produccion (haber creado antes la `/dist`
 
 `<button onclick="history.back()" class="text-blue-500 hover:underline ml-4">regresar</button> `
 
+# EXPLICACION CCILOS DE CARGA
+
+(cicloTrabaosViewTransitionJS)[https://docs.astro.build/en/guides/view-transitions/#lifecycle-events]
+
+```
+// antes de que la pagina empiece a cargar (loading o snipper)
+    document.addEventListener('astro:before-preparation',()=>{console.log('astro:before-preparation')})
+    //
+    document.addEventListener('astro:after-preparation',()=>{console.log('astro:after-preparation')})
+
+    document.addEventListener('astro:before-swap',()=>{console.log('astro:before-swap')})
+    //
+    document.addEventListener('astro:after-swap',()=>{console.log('astro:after-swap')})
+    // despues de que la pagina se cargo
+    document.addEventListener('astro:page-load',()=>{console.log('hola')})
+```
+
 # PATH ALIAS
 
 (pathAlias)[https://docs.astro.build/en/guides/imports/#aliases]
