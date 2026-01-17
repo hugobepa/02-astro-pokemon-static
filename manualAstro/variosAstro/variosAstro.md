@@ -16,6 +16,14 @@ npm run preview ( ver como quedaria en produccion (haber creado antes la `/dist`
 
 2. github repositorio cambiar ` .com  x  .dev` abrir VS nube
 
+# VOLVER PAGINA ANTERIOR
+
+1. ademas en `src\pages\pokemons\[name].astro` add:
+
+- volver pagina anterior: `onclick="history.back()"`
+
+`<button onclick="history.back()" class="text-blue-500 hover:underline ml-4">regresar</button> `
+
 # PATH ALIAS
 
 (pathAlias)[https://docs.astro.build/en/guides/imports/#aliases]
@@ -30,7 +38,7 @@ npm run preview ( ver como quedaria en produccion (haber creado antes la `/dist`
       "@components/*": ["./src/components/*"],
 ```
 
-0. archivo:
+- archivo:
 
 ```
 ...,

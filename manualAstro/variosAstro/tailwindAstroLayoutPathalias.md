@@ -1,6 +1,4 @@
-(tailwindAstro)[https://docs.astro.build/en/guides/styling/#tailwind]
-
-# TAILWIND
+# CREAR Y CONFIGURAR PROYECTO
 
 0. crear carpeta, con nombre de proyecto.
 1. instalar astro, T: npm create astro@latest .
@@ -9,12 +7,28 @@
    * typescript strict -- yes
    * install depedencies -- yes
    * git repository -- yes
-2. instalar tailwind: npx astro add tailwind
+2. desabilitar barra astro, T: npm run astro preferences disable devToolbar
+
+   - se crea en ".astro\settings.json":
+
+   ```
+   "devToolbar": {
+   	"enabled": false
+   }
+   ```
+
+   - para volver a ver eliminar esta orden o ponerla en `true`
+
+# TAILWIND
+
+(tailwindAstro)[https://docs.astro.build/en/guides/styling/#tailwind]
+
+1. instalar tailwind: npx astro add tailwind
    - instalar tailwindxxxx: yes
    - Astro will scaffold ./src/styles/global.css. : yes
    - Astro will make the following changes to your config file: yes
-   - add import `../styles/global.css` to `src/layouts/Layout.astro`
-3. hacer la prueba en ""
+   - add `import ../styles/global.css` to `src/layouts/Layout.astro`
+2. hacer la prueba en ``src\pages\index.astro``
 
 ```
 ---
@@ -90,4 +104,39 @@ import MainLayout from '../layouts/MainLayout.astro';
 <MainLayout title="Home Page">
     <h1 class="text-3xl font-bold text-red-600 underline">Astro</h1>
 </MainLayout>
+```
+# PATH ALIAS
+
+(pathAlias)[https://docs.astro.build/en/guides/imports/#aliases]
+
+0. modificar `tsconfig.json`:
+
+- declara la base en el root. `"baseUrl": ".", `
+- se crea ruta especifica:
+
+```
+"paths": {
+      "@components/*": ["./src/components/*"],
+```
+
+- archivo:
+
+```
+...,
+ "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@components/*": ["./src/components/*"],
+      "@interfaces/*": ["./src/interfaces/*"],
+      "@layouts/*": ["./src/layouts/*"]
+    }
+  }
+```
+
+1. ejemplos:
+
+```
+import **** from '@components/pokemon/PokemonCard.astro'
+import Button from '@interfaces/controls/Button.astro';
+import logoUrl from '@layouts/logo.png?url';
 ```

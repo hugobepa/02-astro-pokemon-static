@@ -19,6 +19,7 @@
 ## externa
 
 (templates_404)[https://dev.to/stackfindover/35-html-404-page-templates-5bge]
+(navBar)[https://www.creative-tim.com/twcomponents/component/simple-navbar-3]
 (apiPokemon)[https://pokeapi.co/]
 
 ### deploy
